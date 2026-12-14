@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fashion Styles and Trends</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-shape shape-a"></div>
+  <div class="ambient-shape shape-b"></div>
+
+  <header class="hero">
+    <p class="eyebrow">Editorial Journal</p>
+    <h1>Fashion Styles and Trends</h1>
+    <p class="subtitle">
+      A living guide to silhouettes, textures, and seasonal aesthetics. Discover what is rising now and how to style it with confidence.
+    </p>
+    <button id="exploreBtn" class="cta-btn">Explore Trends</button>
+  </header>
+
+  <main>
+    <section id="trends" class="panel">
+      <div class="section-head">
+        <h2>Trending This Season</h2>
+        <p>Tap a category to filter trend cards.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="street">Streetwear</button>
+        <button class="filter-btn" data-filter="minimal">Minimal</button>
+        <button class="filter-btn" data-filter="vintage">Vintage</button>
+        <button class="filter-btn" data-filter="runway">Runway</button>
+      </div>
+
+      <div class="trend-grid" id="trendGrid">
+        <article class="trend-card" data-category="street">
+          <h3>Utility Street Layers</h3>
+          <p>Overshirts, cargo pockets, and tonal sneakers for practical cool.</p>
+          <span>Streetwear</span>
+        </article>
+        <article class="trend-card" data-category="minimal">
+          <h3>Quiet Luxury Basics</h3>
+          <p>Crisp tailoring in creams, stone, and charcoal with clean accessories.</p>
+          <span>Minimal</span>
+        </article>
+        <article class="trend-card" data-category="vintage">
+          <h3>Retro Knit Revival</h3>
+          <p>Patterned cardigans, flared trousers, and warm nostalgic palettes.</p>
+          <span>Vintage</span>
+        </article>
+        <article class="trend-card" data-category="runway">
+          <h3>Metallic Statement Pieces</h3>
+          <p>Reflective fabrics and sculptural lines moving from runway to street.</p>
+          <span>Runway</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel split">
+      <div>
+        <h2>Style Formula</h2>
+        <p>
+          Build a standout look with this simple formula:
+        </p>
+        <ol>
+          <li>Choose one dominant texture.</li>
+          <li>Keep your base palette cohesive.</li>
+          <li>Add one bold accent piece.</li>
+        </ol>
+      </div>
+      <div class="spotlight-card">
+        <h3>Weekly Spotlight</h3>
+        <p id="spotlightText">Layer a structured blazer over relaxed denim to balance sharp and casual tones.</p>
+        <button id="nextTipBtn" class="ghost-btn">Next Styling Tip</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Curated for style explorers.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
